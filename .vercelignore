@@ -1,0 +1,25 @@
+# Upload source only; local databases, credentials, tools and previews stay here.
+.git
+.next
+.vercel
+.vinext
+.wrangler
+.sites-runtime
+.openai
+.agents
+.codex
+.tools
+.data
+node_modules
+dist
+out
+outputs
+work
+coverage
+.env*
+*.db
+*.db-*
+*.sqlite*
+*.tsbuildinfo
+npm.cmd
+npm-debug.log*
